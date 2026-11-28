@@ -18,7 +18,7 @@
   "fcost": 14,
   "fish": 0,
   "fpath": 1,
-  "gold": 1464,
+  "gold": 1466,
   "hol": 23,
   "idrop": 2750,
   "ieff": 9026,
@@ -37,8 +37,8 @@
   "oskill": 163,
   "osummon": 0,
   "ptl": 0,
-  "qe": 6030,
-  "qg": 5683,
+  "qe": 6031,
+  "qg": 5684,
   "qgreet": 201,
   "qinfo": 251,
   "qmiss": 13,
@@ -53,12 +53,12 @@
   "rare": 1,
   "resp": 10,
   "rew": 3206,
-  "seen": 2322,
+  "seen": 2330,
   "seff": 3931,
   "skin": 23,
   "sla": 7390,
   "spf": 30,
-  "spm": 5145,
+  "spm": 5154,
   "spw": 15877,
   "spz": 16546,
   "start": 823,
@@ -81,13 +81,13 @@
   "zsub": 30
  },
  "dropTables": {
-  "built": 1795823453,
-  "kills": 46575,
-  "mobs": 2285,
+  "built": 1795869659,
+  "kills": 47347,
+  "mobs": 2293,
   "submissions": 13
  },
  "fixes": 7,
- "hash": "97a70729253d92ad",
+ "hash": "4f16cf0615355a73",
  "recorded": {
   "newSpawns": 2,
   "questRewardsFromGame": 169
@@ -98,7 +98,7 @@
    "forever": true,
    "licence": "GPL-3.0 (see LICENSE-DATA.txt)",
    "name": "questie",
-   "ref": "189e66d",
+   "ref": "01902c6",
    "repo": "Questie/QuestieDB",
    "title": "QuestieDB (WoW Forever)"
   },
@@ -136,7 +136,7 @@
    "forever": true,
    "licence": "MIT",
    "name": "att",
-   "ref": "3b5a8ce",
+   "ref": "c5eb800",
    "repo": "ATTWoWAddon/AllTheThings",
    "title": "AllTheThings (WoW Forever database)"
   },
@@ -152,7 +152,7 @@
    "forever": true,
    "licence": "GPL-3.0-or-later",
    "name": "spf",
-   "ref": "d48d83b",
+   "ref": "db1f032",
    "repo": "cjber/shortest-path-forever",
    "title": "Shortest Path Forever"
   },
@@ -160,7 +160,7 @@
    "forever": true,
    "licence": "CC BY-SA 4.0 (data; includes Blackthornes Farmer MIT, EG Link CC BY 4.0, Everloot CC BY-SA 4.0)",
    "name": "droptables",
-   "ref": "82924fe",
+   "ref": "8e92b29",
    "repo": "valcheffnet/DropTables",
    "title": "Drop Tables (WoW Forever loot counts)"
   },

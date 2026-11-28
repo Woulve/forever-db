@@ -16,7 +16,7 @@ Sources in priority order: client, questie, att, vmangos, cmangos, pfquest, lega
 | spf | 0 (0 only here) | 0 (0 only here) | 0 (0 only here) | 0 (0 only here) |
 | terrain | 0 (0 only here) | 0 (0 only here) | 0 (0 only here) | 0 (0 only here) |
 
-Merged: npc 15837, obj 12116, item 32280, quest 6333, qg 5683, qe 6030, vend 3933, rew 3203, drop 11016, odrop 3763, idrop 2750, qx 6087, nfac 7604, dng 232, ind 154, taxi 101, umap 60, umaa 61, area 1404, ach 493, ctree 6797, crit 3407, mtree 2883, hol 23, sla 7390, ieff 9026, seff 3931, tset 9, bpet 122, ctun 103, wmo 1081, legacy 5, lcrit 6, explore 43, spf 30, zbord 58, abord 833, agrid 6, ptl 0, qwk 0, qgreet 200, oskill 115, start 823, world 3136, spw 15877, spz 16546, qtext 6040, qrw 5369
+Merged: npc 15837, obj 12116, item 32280, quest 6333, qg 5684, qe 6031, vend 3933, rew 3203, drop 11016, odrop 3763, idrop 2750, qx 6087, nfac 7604, dng 232, ind 154, taxi 101, umap 60, umaa 61, area 1404, ach 493, ctree 6797, crit 3407, mtree 2883, hol 23, sla 7390, ieff 9026, seff 3931, tset 9, bpet 122, ctun 103, wmo 1081, legacy 5, lcrit 6, explore 43, spf 30, zbord 58, abord 833, agrid 6, ptl 0, qwk 0, qgreet 200, oskill 115, start 823, world 3136, spw 15877, spz 16546, qtext 6040, qrw 5369
 
 Forever-only entries (only the Forever source has them): npc 5196, obj 759, item 5591, quest 259
 
