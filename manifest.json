@@ -12,7 +12,7 @@
   "ctun": 103,
   "ctype": 336,
   "dng": 237,
-  "drop": 11062,
+  "drop": 11063,
   "enc": 1,
   "explore": 43,
   "fcost": 14,
@@ -38,7 +38,7 @@
   "osummon": 0,
   "ptl": 0,
   "qe": 6038,
-  "qg": 5690,
+  "qg": 5692,
   "qgreet": 201,
   "qinfo": 251,
   "qmiss": 13,
@@ -47,18 +47,18 @@
   "qsp": 144,
   "qsrc": 46,
   "qtext": 6040,
-  "quest": 6333,
+  "quest": 6334,
   "qwk": 96,
   "qx": 6087,
   "rare": 1,
   "resp": 10,
-  "rew": 3206,
+  "rew": 3207,
   "seen": 2333,
   "seff": 3931,
   "skin": 23,
   "sla": 7390,
   "spf": 30,
-  "spm": 5156,
+  "spm": 5157,
   "spw": 15877,
   "spz": 16543,
   "start": 823,
@@ -81,13 +81,13 @@
   "zsub": 30
  },
  "dropTables": {
-  "built": 1795903940,
-  "kills": 47460,
+  "built": 1795954845,
+  "kills": 47580,
   "mobs": 2296,
-  "submissions": 14
+  "submissions": 13
  },
  "fixes": 7,
- "hash": "a3db54a873ff6c9e",
+ "hash": "69f43082e9be30c6",
  "recorded": {
   "newSpawns": 2,
   "questRewardsFromGame": 169
@@ -105,7 +105,7 @@
   {
    "licence": "GPL-2.0-or-later",
    "name": "vmangos",
-   "ref": "6a1409d",
+   "ref": "917b123",
    "release": "db_latest",
    "repo": "vmangos/core",
    "title": "VMaNGOS world database"
@@ -136,7 +136,7 @@
    "forever": true,
    "licence": "MIT",
    "name": "att",
-   "ref": "837840e",
+   "ref": "428f0e0",
    "repo": "ATTWoWAddon/AllTheThings",
    "title": "AllTheThings (WoW Forever database)"
   },
@@ -144,7 +144,7 @@
    "forever": true,
    "licence": "GPL-3.0-or-later",
    "name": "legacy",
-   "ref": "c5779a5",
+   "ref": "8c8bf4b",
    "repo": "cjber/legacy-forever",
    "title": "LegacyForever"
   },
@@ -152,7 +152,7 @@
    "forever": true,
    "licence": "GPL-3.0-or-later",
    "name": "spf",
-   "ref": "4c133fc",
+   "ref": "01d1807",
    "repo": "cjber/shortest-path-forever",
    "title": "Shortest Path Forever"
   },
@@ -160,7 +160,7 @@
    "forever": true,
    "licence": "CC BY-SA 4.0 (data; includes Blackthornes Farmer MIT, EG Link CC BY 4.0, Everloot CC BY-SA 4.0)",
    "name": "droptables",
-   "ref": "d9738c7",
+   "ref": "cdff107",
    "repo": "valcheffnet/DropTables",
    "title": "Drop Tables (WoW Forever loot counts)"
   },
