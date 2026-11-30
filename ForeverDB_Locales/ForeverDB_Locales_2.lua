@@ -1453,6 +1453,7 @@ t[818]={d="Meine Augen sind zwar nicht mehr so scharf, aber ich kann immer noch 
 t[8181]={d="Meine eingehende Beschäftigung mit den Mosh'aru-Schrifttafeln bestätigt den Verdacht auf schlechte Neuigkeiten, $N. Hakkars wahre Gestalt, der Gott selbst, kann mit genau dem Ei wiedergeboren werden, in dem Ihr ihn gefangen habt. Yeh'kinya sagte Euch, dass es seiner Macht Einhalt gebiete, aber eigentlich dient es seiner Wiederherstellung! Der Troll hat Euch in die Irre geführt!$B$BGeht zu Yeh'kinya und verlangt das Ei von ihm. Betet, dass wir Hakkars Rückkehr noch rechtzeitig verhindern können!",o="Sprecht mit Yeh'kinya."}
 t[8182]={d="$N, unsere schlimmsten Befürchtungen sind eingetroffen. Laut der Legende herrschte der Seelenschinder in der alten Welt der Trolle mit uneingeschränkter Macht und ließ das Böse und Terror walten. Wenn er jetzt nicht aufgehalten werden kann, dann könnte sich seine neue Schreckensherrschaft in ganz Azeroth verbreiten!$B$BEs gibt eine Gesandtschaft zandalarianischer Trolle, die uns beim Eindämmen dieser finsteren Flut behilflich sein könnte. Sie kampieren auf der Insel Yojamba, fern der Küste des Schlingendorntals, westlich der Ruinen von Zul'Kunda. Sprecht mit ihrem Anführer Molthor und betet dafür, dass er weiß wie man Hakkar bezwingen kann.",o="Sprecht mit Molthor im Schlingendorntal."}
 t[8183]={d="Das Herz von Hakkar brennt noch immer im Inneren. Obwohl der Seelenschinder besiegt ist, bleibt das Wesen seiner Macht doch noch in dem verfluchten Organ enthalten.",o="Bringt das Herz von Hakkar zu Molthor auf die Insel Yojamba."}
+t[81885]={o="Sprecht mit Gregory, um das Ritual zu beginnen."}
 t[819]={d="Auf einem kleinen Schild an einem Ende des Fässchens steht:$B$B\"Chen Stormstout -$B$BMöge es Euren Geist erheben und Euch Mut machen.\"",o="Sucht jemanden, der etwas über Chens leeres Fässchen weiß."}
 t[81900]={o="Findet einen Experten für die Tiere in den Verwüsteten Landen."}
 t[81917]={o="Bringt 5 höllische Kettenverbunde zu Blutmagierin Lynnore in den Verwüsteten Landen."}
@@ -1463,6 +1464,7 @@ t[8201]={d="Es ist wahr. Hakkar hat sich in Zul'Gurub eingenistet und badet in d
 t[82062]={o="Sprecht mit dem zerlumpten Reisenden."}
 t[82084]={o="Macht die Zauberbuchmaterialien, die der Bibliothekar angefordert hat, ausfindig und sammelt sie ein."}
 t[821]={d="Möchtet Ihr eine Kostprobe von Chens Namensvetter? Ahh, das Stormstout ist ein gehaltvolles Gebräu. Chen gab das Rezept an meinen Mentor weiter und mein Mentor gab es mir. Ich möchte, dass Ihr mir ein paar Dinge besorgt, aber eins möchte ich Euch sagen: Der Kick ist es wert.$B$BBringt mir 5 Savannenlöwenhauer von beliebigen Savannenlöwen, 5 Ebenenschreiternieren von beliebigen Ebenenschreitern und 1 Donnerechsenhorn von einer Sturmschnauze. Das sollte bestens funktionieren.$B$BIhr findet diese Zutaten überall im Brachland.",o="Bringt Braumeister Drohn in Ratchet 5 Savannenlöwenhauer, 5 Ebenenschreiternieren und 1 Donnerechsenhorn."}
+t[82135]={o="Bringt die Echokugel der Mannoroc zu Katharina der Reinen in Stormwind."}
 t[822]={d="Gutes Zeug, dieses Stormstout, was?$B$BIch habe noch ein Rezept, das ich von Chen gelernt habe. Hättet Ihr Interesse? Die Herstellung dauert nicht lange und es könnte Euch nützlich sein, wenn Ihr Eure Abenteuer fortsetzen wollt.$B$BBringt mir 5 Blitzschlagdrüsen einer beliebigen Sturmechse, 1 Donnerfalkenspeicheldrüse von großen Donnerfalken und eine Kodoleber einer beliebigen Kodoart des Brachlandes.$B$BWie ich sagte, das Zeug hat es in sich; das ist das Troggbräu, das ich kürzlich erwähnte.",o="Bringt Braumeister Drohn in Ratchet 5 Blitzschlagdrüsen, 1 Donnerfalkenspeicheldrüse und 1 Kodoleber."}
 t[8227]={d="Inmitten von zerbrochenen Angelruten und anderen Geräten, liegt ein zusammengerolltes, seidenes Maßband. An dem Band hängt ein Schild mit der Aufschrift:$B$B\"Nat Pagle, die Düstermarschen.\"",o="Bringt Nats Maßband zu Nat Pagle in den Marschen von Dustwallow zurück."}
 t[823]={d="Auch wir in Sen'jin sind nicht ohne eigene Probleme und wir danken Euch für Eure Hilfe. Aber die Neuigkeiten, die Ihr über die Burning Blade bringt, können Probleme für jedermann bedeuten.$B$BIn Klingenhügel ist ein Orc stationiert, Orgnil Soulscar, der Durotar vor solch Bösem wie den Burning Blade bewacht! Geht zu Orgnil und berichtet ihm von unserer Not sowie von Euren Neuigkeiten über das Tal der Prüfungen. Er wird diese Dinge wissen wollen.$B$BKlingenhügel liegt im Norden.",o="Sprecht mit Orgnil Soulscar in Klingenhügel."}
@@ -1530,7 +1532,7 @@ t[8311]={d="Ich würde gerne während der Schlotternächte zum Süßigkeitensamm
 t[8312]={d="Ich würde gerne während der Schlotternächte zum Süßigkeitensammeln gehen, aber ich kann nicht, ich bin krank. Wenn Ihr für mich loszieht, dann werde ich Euch Eure gesammelten Süßigkeiten gegen welche eintauschen, die ich bereits hier habe! Ich glaube Ihr werdet sie mögen - sie verwandeln Euch entweder in etwas Lustiges oder Gruseliges!$B$BAlle Gastwirte in den größeren Städten verteilen während der Schlotternächte Süßigkeiten - sprecht mit ihnen und führt ihnen vor, nach was sie Euch fragen! In Sen'jin verteilt auch ein Troll namens Kali Remik Süßes. Sobald Ihr die Süßigkeiten habt, kommt hierher zu mir zurück!",o="Sprecht mit den Gastwirten in Orgrimmar, Undercity und Thunder Bluff, sowie mit Kali Remik in Sen'jin. Führt ihnen vor, nach was sie im Gegenzug für die Süßigkeiten verlangen. Kehrt zu Spoops ins Waisenhaus von Orgrimmar mit einem Marzipan aus Thunder Bluff, einer Kaugummikugel der Darkspear, Nugat aus Orgrimmar und einem Pfefferminzbonbon aus Undercity zurück."}
 t[8313]={d="Das Rezept für die Zubereitung von Sandwürmern ist zwar lesbar, enthält aber Hinweise auf Kräuter und Gewürze, von denen Ihr noch nie gehört habt. Calandrath weiß vielleicht mehr über die Pflanzen, die in der Wüste wachsen, damit das Rezept einen Sinn ergibt.",o="Bringt die ausgerissene Rezeptseite zu Calandrath ins Gasthaus der Burg Cenarius."}
 t[8314]={d="Wir stehen kurz vor einem Durchbruch, $n. Dank der von Euch beschafften Abpausbilder ist es mir gelungen, die Glyphen auf diesem Kristallprisma nachzubilden. Es sieht so aus, als würden sie den Qiraji und anderen unbekannten Wesen dazu dienen, mit den Silithiden zu kommunizieren.$B$BLeider ist das alles, was ich aus diesen Glyphen herauskriegen konnte. Wir müssen eine Möglichkeit finden, wie wir die in den Kristallen versteckten Botschaften freilegen können.$B$BNehmt dieses glyphenverzierte Kristallprisma und bringt es Geologin Lerchenbann auf Burg Cenarius. Sie müsste uns weiterhelfen können.",o="Rutgar Glyphshaper in Bronzebeards Lager möchte, dass Ihr Geologin Larksbane auf Burg Cenarius in Silithus das glyphenverzierte Kristallprisma bringt."}
-t[8315]={d="Die Glyphen zeigen einen Abgesandten der Qiraji, wie er sich mit drei Silithiden vor den Knochen eines großen Drachen trifft. Über den Glyphen steht, soweit ich dass beurteilen kann, eine Art Kode. Es könnte gut sein, dass dieser Kode der Schlüssel zur Beschwörung des Abgesandten ist.$B$BIch werde eine Kopie des Glyphenkodes anfertigen, den Ihr vor den Knochen von Grakkarond in den Sand schreiben müsst. Wenn ich Recht habe, werden die Oberanführer in dem Glauben dort auftauchen, dass neue Informationen zur Übertragung bereit stehen. Streckt sie nieder und konfrontiert den Abgesandten. Er besitzt den Schlüssel für die Kristalle...",o="Geologin Larksbane auf Burg Cenarius in Silithus möchte, dass Ihr ihr den Kristallentriegelungsmechanismus vom Abgesandten der Qiraji beschafft. Nehmt die Glyphen der Anrufung, begebt Euch zu den Knochen von Grakkarond südlich von Burg Cenarius und zeichnet sie dort in den Sand. Sollte der Abgesandte der Qiraji erscheinen, tötet ihn und nehmt den Kristallentriegelungsmechanismus an Euch. Kehrt anschließend zu Geologin Larksbane zurück. Für diese Aufgabe werdet Ihr eine kleine Armee benötigen, <Name>!"}
+t[8315]={d="Die Glyphen zeigen einen Abgesandten der Qiraji, wie er sich mit drei Silithiden vor den Knochen eines großen Drachen trifft. Über den Glyphen steht, soweit ich dass beurteilen kann, eine Art Kode. Es könnte gut sein, dass dieser Kode der Schlüssel zur Beschwörung des Abgesandten ist.$B$BIch werde eine Kopie des Glyphenkodes anfertigen, den Ihr vor den Knochen von Grakkarond in den Sand schreiben müsst. Wenn ich Recht habe, werden die Oberanführer in dem Glauben dort auftauchen, dass neue Informationen zur Übertragung bereit stehen. Streckt sie nieder und konfrontiert den Abgesandten. Er besitzt den Schlüssel für die Kristalle...",o="Geologin Larksbane auf Burg Cenarius in Silithus möchte, dass Ihr ihr den Kristallentriegelungsmechanismus vom Abgesandten der Qiraji beschafft. Nehmt die Glyphen der Anrufung, begebt Euch zu den Knochen von Grakkarond südlich von Burg Cenarius und zeichnet sie dort in den Sand. Sollte der Abgesandte der Qiraji erscheinen, tötet ihn und nehmt den Kristallentriegelungsmechanismus an Euch. Kehrt anschließend zu Geologin Larksbane zurück. Für diese Aufgabe werdet Ihr eine kleine Armee benötigen, <name>!"}
 t[8317]={d="Das Rezept kommt gelegen. Ich mache mich besser an die Arbeit, damit ich ein paar geräucherte Wüstenknödel für heute bereit habe. Ich könnte dabei etwas Hilfe gebrauchen, Ihr werdet dafür auch belohnt werden.",o="Calandrath von der Burg Cenarius braucht 10 geräucherte Wüstenknödel."}
 t[8318]={d="Einige Kultisten der Twilight-Hammer tragen mit Kauderwelsch beschriftete Papiere bei sich. Ich möchte, dass Ihr mir ein paar dieser Texte bringt, $C.$B$BIch habe zwar keine Möglichkeit, dieses Geschreibsel zu verstehen, doch das ist nicht der springende Punkt! Mit Hilfe dieser Papiere tauschen die verschiedenen Gruppierungen der Twilight untereinander geheime Nachrichten aus. Mit jeder Nachricht, die wir aus dem Verkehr ziehen, stören wir ihre Kommunikation untereinander!",o="Bringt Bor Wildmane auf Burg Cenarius 10 verschlüsselte Texte der Twilight."}
 t[832]={d="<Die Stimme aus dem Anhänger erreicht direkt Euren Verstand.>$B$BGazz'uz?$B$BGazz'uz... Bericht!$B$BMan hat von Eurer Entdeckung in der Knochenhöhle gehört. Ihr müsst Euch auf einen Angriff vorbereiten!$B$BGazz'uz, ich befehle Euch, mir zu antworten! Sagt etwas, sonst werde ich dafür sorgen, dass Neeru Fireblade von Eurer Anwesenheit erfährt, dann wird es Euch schlecht ergehen.$B$BVersucht nicht, Eure Fertigkeiten mit denen Neerus zu messen...$B$B... Gazz'uz, seid Ihr da...?",o="Bringt Neeru Fireblade dieses Auge."}
@@ -1589,6 +1591,7 @@ t[841]={d="Ich stelle mal eine Vermutung an - Ihr habt, welch weltbeendende, ruc
 t[8410]={d="Bath'rah der Windbehüter sucht nach einem Schamanen von Eurer Weisheit. Als Zeichen Eurer Bereitschaft bittet er Euch, ihm Proben eines jeden Elements zu bringen.$B$BUm Bath'rah zu finden, begebt Euch zu dem Fluss östlich von Tarrens Mühle. Folgt seinem Verlauf Richtung Norden, irgendwann trefft Ihr auf die Ruinen, in denen sich Bath'rah niedergelassen hat.",o="Bath'rah der Windbehüter möchte, dass Ihr jeweils eine Probe Luft, Feuer, Erde und Wasser für ihn sammelt."}
 t[8411]={d="Willkommen, $C. Bringt mir zuerst die Elemente und dann unterhalten wir uns.$B$BIch brauche erst das Feuer, die Luft, das Wasser und die Erde, bevor ich Euch vertraue, Mann. Ich muss wissen, ob Ihr gut unterrichtet seid.",o="Bringt Bath'rah dem Windbehüter die Elemente Erde, Luft, Feuer und Wasser."}
 t[8412]={d="Die Elementare an diesem Ort haben sich gegen mich gewendet.$B$BIhr kennt Euch mit den Mächten der Totems besser als jeder andere aus und ich brauche jetzt ein Geistertotem zu meinem Schutz. Wir haben bereits die Elemente, jetzt brauchen wir etwas mit noch mehr Natur. Etwas noch Wilderes.$B$BIn den Westlichen Pestländern könnt Ihr Bären für Klauen und Spinnen für Augen töten. Mit etwas Glück, könnt Ihr beides auch bei den dort lebenden Aasgeiern finden, sie fressen alles.",o="Bringt Bath'rah dem Windbehüter die Komponenten für das Geistertotem."}
+t[84124]={o="Kehrt zum Altar der Ehrerbietung zurück"}
 t[8413]={d="Das Geistertotem alleine ist nicht stark genug. Um erfolgreich zu sein, benötigen wir noch etwas Voodoomagie.$B$BDie Trolle im Versunkenen Tempel besitzen Federn, die von mächtiger Voodoomagie erfüllt sind. Begebt Euch dorthin und besiegt Schlitzer, Mijan, Zolo, Hukku, Zul'lor und Loro. Mit ihren Federn haben wir genug Macht, um ein starkes Geistertotem zu formen.",o="Bringt Bath'rah dem Windbehüter die Voodoofedern."}
 t[84135]={o="Nutzt einen Stein oder etwas Ähnliches, um Teile vom Mech zu lösen."}
 t[84137]={o="Findet einen Nutzen für den gelenkten Auftriebsbeschleuniger."}
@@ -1613,6 +1616,7 @@ t[84160]={o="Sammelt 15 Giftproben aus Silithus und bringt sie zusammen mit 20 G
 t[84161]={o="Sammelt 15 Giftproben aus Silithus und bringt sie zusammen mit 20 Gold und einem Paar Armschienen der Furcht zu Mokvar in Orgrimmar zurück."}
 t[84162]={o="Sammelt 15 Giftproben aus Silithus und bringt es zusammen mit 20 Gold und einem Paar Armschienen der Ehre zu Mokvar in Orgrimmar zurück."}
 t[84163]={o="Bringt Deliana in Ironforge einen Gürtel des Wildherzens und ein Paar Handschuhe des Wildherzens."}
+t[84165]={o="Bringt Deliana in Ironforge einen Gürtel des Magisters und ein Paar Handschuhe des Magisters."}
 t[84166]={o="Bringt Deliana in Ironforge einen Gürtel des Lichts und ein Paar Stulpen des Lichts."}
 t[84167]={o="Bringt Deliana in Ironforge einen Gürtel des Gläubigen und ein Paar Handschuhe des Gläubigen."}
 t[84168]={o="Bringt Deliana in Ironforge einen Gürtel der Schattenkunst und ein Paar Handschuhe der Schattenkunst."}
@@ -1621,7 +1625,9 @@ t[84171]={o="Bringt Mokvar in Orgrimmar einen Gürtel des Wildherzens und ein Pa
 t[84173]={o="Bringt Mokvar in Orgrimmar einen Gürtel des Magisters und ein Paar Handschuhe des Magisters."}
 t[84176]={o="Bringt Mokvar in Orgrimmar eine Kordel der Elemente und ein Paar Stulpen der Elemente."}
 t[84178]={o="Bringt Mokvar in Orgrimmar einen Gürtel der Ehre und ein Paar Stulpen der Ehre."}
+t[84179]={o="Kehrt mit einem Paar Stiefel des Wildherzens, einem Kilt des Wildherzens und einer Schiftung des Wildherzens zu Deliana in Ironforge zurück."}
 t[8418]={d="Jetzt müssen wir die gereinigten Geißelsteine kombinieren und eine Waffe herstellen, die die Reihen der Untoten erschüttert. Das ist keine einfache Aufgabe, $n. Nur die Trolle des Versunkenen Tempels besitzen diese Art seltener Magie, die fähig ist, das Böse von etwas gegen sich selbst zu richten.$b$bIm Tempel sind die Trolle bekannt als Schlitzer, Mijan, Zolo, Hukku, Zul'lor und Loro. Verspürt keine Reue für ihre verderbten Seelen... sie sind nicht frei von Bösem.",o="Bringt die Voodoofedern zu Ashlam Valorfist."}
+t[84181]={o="Kehrt mit einem Paar Stiefel des Magisters, Gamaschen des Magisters und einem Mantel des Magisters zu Deliana in Ironforge zurück."}
 t[84182]={o="Kehrt mit einem Paar Stiefel des Lichts, Beinplatten des Lichts, und einer Schiftung des Lichts zu Deliana in Ironforge zurück."}
 t[8419]={d="$n, ein Wichtel im Teufelswald namens Impsy hat nach Euch verlangt. Seine Bitte ist etwas merkwürdig, da er möchte, dass Ihr ihm ein Stück Teufelsstoff als Zeichen des guten Willens bringt. Bedenkt man die Macht, die Ihr bereits als Hexenmeister besitzt, kann ich nur vermuten, dass Ihr wisst, dass die Satyrn des Teufelswalds diesen Teufelsstoff bei sich tragen.$b$bIhr findet Impsy nördlich der Blutgiftfälle, von denen ich hörte, dass sie um diese Jahreszeit recht schön sein sollen.",o="Bringt ein Stück Teufelsstoff zu Impsy im Teufelswald."}
 t[84198]={o="Gebt Deliana Euren Helm des Lichts und Eure Brustplatte des Lichts."}
@@ -2078,7 +2084,7 @@ t[8958]={d="Valthalaks Seele wurde in diesem Amulett verwahrt. In unserer Gier h
 t[8959]={d="Valthalaks Seele wurde in diesem Amulett verwahrt. In unserer Gier haben wir es wie Narren in drei Teile aufgeteilt ohne um den Fluch zu wissen, der uns heimsuchen würde.$B$BDie einzige Möglichkeit, den Fluch aufzuheben, besteht darin das Amulett wieder zusammenzusetzen. Kehrt zu Deliana zurück und sagt ihr, dass Bodley unsere einzige Hoffnung ist, die einzelnen Teile wiederzufinden.$B$BIch selbst kann nun endlich in Frieden ruhen. Ich wünsche Euch viel Glück, Ihr werdet es brauchen.",o="Kehrt mit einem Paar Stiefel der Ehre, Beinplatten der Ehre und einer Schiftung der Ehre zu Deliana in Ironforge zurück."}
 t[896]={d="Als Werftmeister eines so geschäftigen Hafens wie Ratchet habe ich mein Ohr immer am Puls der Zeit. Ich weiß alles über den Verkehr von Waren und Geld zwischen hier und Booty Bay.$b$bDie jüngste Neuigkeit, die ich erfahren habe, betrifft die Felsadermine der Venture Company nordöstlich des Schlickermoores. Einer der Minenarbeiter hat dort einen faustgroßen Smaragd gefunden. Ich kenne ein paar Käufer, die sich die Finger nach so etwas ablecken würden... und ich würde bei einem Verkauf Halbe-Halbe machen.",o="Beschafft Euch von einem der Vorarbeiter oder Vollstrecker der Venture Company den Katzenaugensmaragd und bringt ihn zu Dizzywig in Ratchet."}
 t[8960]={d="Wir müssen also die restlichen Stücke des Amuletts wiederbeschaffen? Bodley zu finden, könnte sich als schwierig erweisen. Er begab sich zurück in den Schwarzfels, um die Schwarzfelsspitze zu betreten, und kam nie zurück.$B$BIch würde Euch raten, den Geisterdetektor des Goblins mitzunehmen, denn ich befürchte, ihm könnte etwas Schlimmes zugestoßen sein.",o="Reist zum Blackrock und benutzt den extradimensionalen Geisterdetektor, um Bodley nahe der Blackrockspitze zu finden."}
-t[8961]={d="Um Lord Valthalak zu beschwören, müssen wir zunächst die anderen beiden Drittel des Amuletts beschaffen. Und dafür brauchen wir wiederum ein Räuchergefäß und einige ganz spezielle Kohlen, die darin verbrannt werden müssen.$B$BEs gibt drei hochrangige Feuerelementare, von denen wir diese Kohlen bekommen können: Lord Incendius in den Schwarzfelstiefen, Feuerwache Glutseher in der Schwarzfelsspitze und der Fürst der Asche in Silithus. Sammelt die Kohlen aus ihren Überresten auf und kehrt dann mitsamt eines geheiligten Räuchergefäßes zu mir zurück. Ihr könnt das Räuchergefäß von der Argentumdämmerung kaufen, wenn sie Euch wohlwollend gesinnt ist.",o="Bringt Bodley im Blackrock Incendius' Pyrophor, Glutsehers Glut, die Asche des Fürsten und ein geheiligtes Räuchergefäß."}
+t[8961]={d="Um Lord Valthalak zu beschwören, müssen wir zunächst die anderen beiden Drittel des Amuletts beschaffen. Und dafür brauchen wir wiederum ein Räuchergefäß und einige ganz spezielle Kohlen, die darin verbrannt werden müssen.$B$BEs gibt drei hochrangige Feuerelementare, von denen wir diese Kohlen bekommen können: Lord Incendius in den Schwarzfelstiefen, Feuerwache Glutseher in der Schwarzfelsspitze und der Fürst der Asche in Silithus. Sammelt die Kohlen aus ihren Überresten auf und kehrt dann mitsamt eines geheiligten Räuchergefäßes zu mir zurück. Ihr könnt das Räuchergefäß von der Argentumdämmerung kaufen, wenn sie Euch wohlwollend gesinnt ist.",o="Bringt Bodley im Blackrock Incendius' Pyrophor, Glutsehers Glut, die Asche von Asharell und ein geheiligtes Räuchergefäß."}
 t[8962]={d="Hört mir gut zu, $C. Jetzt, da wir das Räuchergefäß haben und es anzünden können, brauchen wir noch ein paar weitere Dinge, die wir hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BMor Grauhuf, unser bester Druide, hatte viele enge Freunde im Zirkel des Cenarius, von denen einige den Silithiden zum Opfer gefallen sind. Ihr müsst mir einige Druidenüberreste von den Silithiden beschaffen, die den Bau des Regalschwarms im Südosten von Silithus bewohnen.",o="Bringt Bodley im Blackrock einige Druidenüberreste."}
 t[8963]={d="Hört mir gut zu, $C. Jetzt, da wir das Räuchergefäß haben und es anzünden können, brauchen wir noch ein paar weitere Dinge, die wir hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BIsalien, unsere Priesterin, wuchs in Sternenhauch in Winterquell auf. Ihr müsst mir ein Relikt von Sternenhauch von den Frosthagelriesen der Frosthauchschlucht im Süden von Winterquell bringen, die dafür bekannt sind, von Zeit zu Zeit den Norden unsicher zu machen.",o="Bringt Bodley im Blackrock ein Relikt von Starbreeze."}
 t[8964]={d="Hört mir gut zu, $C. Jetzt, da wir das Räuchergefäß haben und es anzünden können, brauchen wir noch ein paar weitere Dinge, die wir hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um die Geister meiner verstorbenen Kameraden herbeizurufen.$B$BDie Geschwister, Jarien und Sothos, glaubten fest an die Lehren des Scharlachroten Kreuzzugs. Sie strebten danach, Ritter dieser abscheulichen Organisation zu werden. Geht zu Tyrs Hand, in den Östlichen Pestländern, und beschafft mir ein gleißendes Schwert des Zeloten von den dortigen Prätorianern.",o="Bringt Bodley im Blackrock ein gleißendes Schwert des Zeloten."}
@@ -2097,9 +2103,9 @@ t[8980]={d="Das ist in der Tat unerwartet. Es sieht ganz so aus, als ob Fenstad 
 t[8982]={d="Wir müssen unbedingt herausfinden, wer der Lieferant ist. Ich habe sie erst kürzlich dabei beobachtet, wie sie einen Parfümflakon in ihrem Bündel verstaute. Sie sagte mir, dass sie es von Norman, dem Gastwirt, erworben hat.",o="Sprecht mit Gastwirt Norman in Undercity."}
 t[8983]={d="Ist etwas nicht in Ordnung mit meiner Ware? Nun, ich habe noch nie so viele Leute gesehen, die so sehr nach einer Sache verlangt haben.$b$bIch habe meine Bestände von einer Händlerin namens Mara Rennick. Sie ist neu in der Stadt.$b$bSie erwähnte, dass sie noch einige Waren beim Schneider im Magieviertel abzuliefern hätte.",o="Sprecht mit Mara Rennick bei der Schneiderei im Magierviertel von Undercity."}
 t[8984]={d="Hört mal, die Taten eines abtrünnigen Apothekers sind nicht mein Problem. Sollte er tatsächlich unsere Sache untergraben, werde ich die Erste sein, die Euch die richtige Richtung weist.$B$BSollte er unschuldig sein, wird er nichts zu verbergen haben, oder?$B$BIch habe meine Ware beim Apotheker Staffron Lerent erworben. Er arbeitet im Vorgebirge des Hügellands, irgendwo hinter dem Rabenholdtanwesen. Ehrlich gesagt, kam er mir etwas komisch vor.",o="Findet Apotheker Staffron Lerent hinter dem Ravenholdt-Anwesen im Vorgebirge von Hillsbrad."}
-t[8985]={d="Hört mir gut zu, $C. Jetzt, da wir wissen, wo das letzte Stück des Amuletts zu finden ist, brauchen wir noch ein paar weitere Dinge, die wir in das Räuchergefäß hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BIsalien, unsere Priesterin, wuchs in Sternenhauch in Winterquell auf. Ihr müsst mir ein Relikt von Sternenhauch von den Frosthagelriesen der Frosthauchschlucht im Süden von Winterquell bringen, die dafür bekannt sind, von Zeit zu Zeit den Norden unsicher zu machen.",o="Bringt Bodley in der Blackrockspitze ein Relikt von Starbreeze."}
 end)()
 ;(function() if not W["deDE"] then return end local t = D.loc["deDE"]["qtext"]
+t[8985]={d="Hört mir gut zu, $C. Jetzt, da wir wissen, wo das letzte Stück des Amuletts zu finden ist, brauchen wir noch ein paar weitere Dinge, die wir in das Räuchergefäß hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BIsalien, unsere Priesterin, wuchs in Sternenhauch in Winterquell auf. Ihr müsst mir ein Relikt von Sternenhauch von den Frosthagelriesen der Frosthauchschlucht im Süden von Winterquell bringen, die dafür bekannt sind, von Zeit zu Zeit den Norden unsicher zu machen.",o="Bringt Bodley in der Blackrockspitze ein Relikt von Starbreeze."}
 t[8986]={d="Hört mir gut zu, $C. Jetzt, da wir wissen, wo das letzte Stück des Amuletts zu finden ist, brauchen wir noch ein paar weitere Dinge, die wir in das Räuchergefäß hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BMor Grauhuf, unser bester Druide, hatte viele enge Freunde im Zirkel des Cenarius, von denen einige den Silithiden zum Opfer gefallen sind. Ihr müsst mir einige Druidenüberreste von den Silithiden beschaffen, die den Bau des Regalschwarms im Südosten von Silithus bewohnen.",o="Bringt Bodley im Blackrock einige Druidenüberreste."}
 t[8987]={d="Hört mir gut zu, $C. Jetzt, da wir wissen, wo das letzte Stück des Amuletts zu finden ist, brauchen wir noch ein paar weitere Dinge, die wir in das Räuchergefäß hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BDie Geschwister, Jarien und Sothos, glaubten fest an die Lehren des Scharlachroten Kreuzzugs. Sie strebten danach, Ritter dieser abscheulichen Organisation zu werden. Geht zu Tyrs Hand, in den Östlichen Pestländern, und beschafft mir ein gleißendes Schwert des Zeloten von den dortigen Prätorianern.",o="Bringt Bodley im Blackrock ein gleißendes Schwert des Zeloten."}
 t[8988]={d="Hört mir gut zu, $C. Jetzt, da wir wissen, wo das letzte Stück des Amuletts zu finden ist, brauchen wir noch ein paar weitere Dinge, die wir in das Räuchergefäß hineingeben müssen. Wir brauchen einen Fokus, der stark genug ist, um den Geist meines verstorbenen Kameraden herbeizurufen.$B$BKormok, ein Ogernekromant, der unsererm Bund angehörte, liebte es die Seelen der verbannten Toten von der Fegefeuerinsel, nahe der Südküste der Vorgebirge des Hügellands, herbeizurufen. Geht dorthin und beschafft mir etwas Seelenasche der Verbannten von ihren Überresten.",o="Bringt Bodley im Blackrock etwas Seelenasche der Verbannten."}
@@ -3542,6 +3548,8 @@ t[97411]={o="Sammelt 15 Giftproben aus Silithus und bringt sie zusammen mit 20 G
 t[97420]={o="Besorgt 4 Fässer mit Rohöl aus den Operationen der Venture Co. am Nazferitisee und kehrt dann zu Knaz Blunderflame im Schlingendorntal zurück."}
 t[97446]={o="Inspiziert die reitbaren Kodos, um Euer erstes Reittier zu wählen."}
 t[97447]={o="Sammelt 15 Blutproben aus Winterquell und bringt sie zusammen mit 20 Gold und einem Paar Bindungen der Elemente zu Deliana in Ironforge."}
+t[97448]={o="Bringt Deliana in Ironforge eine Kordel der Elemente und ein Paar Stulpen der Elemente."}
+t[97449]={o="Kehrt mit einem Paar Stiefel der Elemente, einem Kilt der Elemente und einem Paar Schulterstücke der Elemente zu Deliana in Ironforge zurück."}
 t[97453]={o="Tötet 6 fleischfressendes Unkraut südlich von Grom'gol und informiert dann Gemmils Mutter."}
 t[97485]={o="Kauft ein Kräuterbündel von Nida der Kräuterkundigen, ein Bündel Zedernzweige von Nata, der Verkäuferin für Verzauberkunstbedarf, und Sehnenfaden von Mahu, dem Verkäufer für Lederverarbeitungsbedarf, sowie Feuerstein und Zunder von Naal, dem Verkäufer für Kochbedarf. Fügt die Gegenstände zusammen und streut das Räucherwerk von der Anhöhe der Jäger."}
 t[97490]={o="Sucht in den südlichen Hügeln von Winterspring nach dem Riesen namens Hagelschuft und besorgt das Frostmoos, das auf ihm wächst."}
@@ -3808,12 +3816,16 @@ t[99161]={o="Tötet Avala und bergt seinen Kern."}
 t[99162]={o="Sammelt die Gewehre von gefallenen Gebirgsjägern."}
 t[99187]={o="Reist zur Schwarzschlundfeste in Kalimdor und bergt das Reliquiar von Tyr."}
 t[992]={d="Wenn Ihr interessiert seid, hätten wir einen offenen Posten im Rang eines temporären Unterfeldmessers in der Gadgetzan Water Company.$B$BDa die Nomaden unsere Brunnen erobern, müssen wir weitere freie Wasserquellen ausschöpfen! Es gibt Wasser in der Wüste, aber nur für die, die klug genug sind, sie erst zu erforschen.$B$BNehmt diesen Wünschelrutenapparat und zapft damit eine Wasserprobe vom Teich in der Nähe der Sandsorrow-Wache. Er befindet sich direkt in Sichtweite der Trolle dort. Bringt mir den angezapften Apparat zurück, wenn Ihr fertig seid!",o="Benutzt den unangezapften Wünschelrutenapparat in der Nähe des Teichs bei der Sandsorrow-Wache. Bringt den angezapften Wünschelrutenapparat zum Leitenden Feldmesser Fizzledowser nach Gadgetzan zurück, wenn Ihr die Probe entnommen habt."}
+t[99201]={o="Erlernt die Fähigkeit \"Geübtes Reiten\" von Xar'Ti."}
 t[99202]={o="Erlernt die Fähigkeit \"Geübtes Reiten\" von Kar Stormsinger."}
+t[99203]={o="Erlernt die Fähigkeit \"Geübtes Reiten\" von Genn Fairweather."}
 t[99204]={o="Erlernt die Fähigkeit \"Geübtes Reiten\" von Kildar."}
 t[99205]={o="Erlernt die Fähigkeit \"Geübtes Reiten\" von Jartsam."}
 t[99208]={o="Erlernt die Fähigkeit \"Geübtes Reiten\" von Velma Warnam."}
 t[99211]={o="Inspiziert die gepanzerten untoten Schlachtrösser, um Euer episches Reittier zu wählen."}
+t[99214]={o="Inspiziert die gepanzerten reitbaren Säbler, um Euer episches Reittier zu wählen."}
 t[99215]={o="Inspiziert die gepanzerten reitbaren Wölfe, um Euer episches Reittier zu wählen."}
+t[99216]={o="Inspiziert die gepanzerten reitbaren Schreiter, um Euer episches Reittier zu wählen."}
 t[99233]={o="Sprecht mit Griniblix dem Beobachter oberhalb der Schlägergrube in Düsterbruch."}
 t[99257]={o="Tötet einen verfallenen Pylonenbeschützer, um sein erschöpftes Kristallherz zu erhalten, und bringt es zu Historiker Biraxas im Tempel von Shen'dralas."}
 t[99258]={o="Werft das erschöpfte Kristallherz in einen instabilen Manariss. Kehrt mit dem Beweis für Erfolg oder Misserfolg zu Historiker Biraxas im Tempel von Shen'dralas zurück."}
@@ -7174,6 +7186,7 @@ t[8185]="Siegelzeichen des Synkretisten"
 t[8186]="Umarmung des Todes"
 t[8187]="Ruf des Falken"
 t[8188]="Vodouisants wachsame Umarmung"
+t[81885]="Das Ritual"
 t[8189]="Allgegenwärtige Sicht"
 t[819]="Chens leeres Fässchen"
 t[8190]="Verhexung des Hoodoo"
@@ -7200,6 +7213,7 @@ t[8201]="Die Schädelsammlung"
 t[82062]="Mehr denn je"
 t[82084]="Eine Lektion in Sachen Schriftkundigkeit"
 t[821]="Chens leeres Fässchen"
+t[82135]="Der Preis der Hoffnung"
 t[822]="Chens leeres Fässchen"
 t[82208]="Großer Freund der Bibliothek"
 t[8221]="Besonderer Fisch - Keefers Engelfisch"
@@ -7391,6 +7405,7 @@ t[841]="Eine weitere Kraftquelle?"
 t[8410]="Elementarbeherrschung"
 t[8411]="Die Beherrschung der Elemente"
 t[8412]="Geistertotem"
+t[84124]="Vermächtnis der Ehre"
 t[8413]="Die Macht des Voodoos"
 t[84135]="Strandbot"
 t[84137]="Mechanische Romanze"
@@ -7416,6 +7431,7 @@ t[84160]="Ein aufrichtiges Angebot"
 t[84161]="Ein aufrichtiges Angebot"
 t[84162]="Ein aufrichtiges Angebot"
 t[84163]="Die angemessene Entlohnung"
+t[84165]="Die angemessene Entlohnung"
 t[84166]="Die angemessene Entlohnung"
 t[84167]="Die angemessene Entlohnung"
 t[84168]="Die angemessene Entlohnung"
@@ -7424,7 +7440,9 @@ t[84171]="Die angemessene Entlohnung"
 t[84173]="Die angemessene Entlohnung"
 t[84176]="Die angemessene Entlohnung"
 t[84178]="Die angemessene Entlohnung"
+t[84179]="Anthions Abschiedsworte"
 t[8418]="Erschaffung des Steins der Macht"
+t[84181]="Anthions Abschiedsworte"
 t[84182]="Anthions Abschiedsworte"
 t[8419]="Die Bitte eines Wichtels"
 t[84198]="Das Beste gibt's zum Schluss"
@@ -9612,6 +9630,8 @@ t[97411]="Ein aufrichtiges Angebot"
 t[97420]="Verringerung, Verwertung, Versöhnung"
 t[97446]="Euer erster Reitkodo"
 t[97447]="Ein aufrichtiges Angebot"
+t[97448]="Die angemessene Entlohnung"
+t[97449]="Anthions Abschiedsworte"
 t[97453]="Schönheitsschnitt"
 t[97485]="Traditionen von Thunder Bluff"
 t[97490]="Hitzeschutz von Hagelschuft"
@@ -9823,6 +9843,8 @@ t[98581]="Archaische Rune"
 t[986]="Ein verirrter Meister"
 t[98601]="Ein schwieriger Pfad"
 t[987]="<UNUSED>"
+end)()
+;(function() if not W["deDE"] then return end local t = D.loc["deDE"]["quest"]
 t[98731]="Segen des großen Katzengeistes"
 t[98738]="Segen des großen windgetragenen Katzengeistes"
 t[98739]="Segen des großen Katzengeistes"
@@ -9831,8 +9853,6 @@ t[98823]="Irdenes Echo"
 t[98824]="Prähistorisches Prisma"
 t[98887]="Konflikt auf den Darkspear-Inseln"
 t[98888]="Konflikt auf den Darkspear-Inseln"
-end)()
-;(function() if not W["deDE"] then return end local t = D.loc["deDE"]["quest"]
 t[98889]="Konflikt auf den Darkspear-Inseln"
 t[98890]="Konflikt auf den Darkspear-Inseln"
 t[98891]="Konflikt auf den Darkspear-Inseln"
@@ -9902,11 +9922,14 @@ t[992]="Gadgetzan Wassersondierung"
 t[99200]="Noch mehr Runenstoff"
 t[99201]="Schnell wie der Wind"
 t[99202]="Schnell wie der Wind"
+t[99203]="Schnell wie der Wind"
 t[99204]="Schnell wie der Wind"
 t[99205]="Schnell wie der Wind"
 t[99208]="Schnell wie der Wind"
 t[99211]="Eine epische Fortbewegungsmethode"
+t[99214]="Eine epische Fortbewegungsmethode"
 t[99215]="Eine epische Fortbewegungsmethode"
+t[99216]="Eine epische Fortbewegungsmethode"
 t[99233]="Prügelei in Düsterbruch"
 t[99257]="Ein Herz aus Kristall"
 t[99258]="Manamanie"
