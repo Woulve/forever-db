@@ -67,6 +67,8 @@ def main():
     check("gathering node's skill from its lock", db["oskill"]["302"] == ["Herbalism", 1])
     check("an object without a lock takes the skill of a node with its name", db["oskill"]["303"] == ["Herbalism", 1])
     check("chests have no skill", "300" not in db["oskill"])
+    check("objective counts: creatures, then objects, then items", db["qcount"]["400"] == [["c", 100, 8], ["o", 300, 1], ["i", 7000, 5]])
+    check("a quest without objectives has no counts", "401" not in db["qcount"])
     check("objects keep every spawn", sum((len(g) - 1) // 2 for g in db["spw"]["o302"]) == 130)
     check("renamed npc", db["npc"]["100"][0] == "Murloc Raider (Forever)")
     check("map spots", db["spm"]["c777"]["1429"] == [500, 600])
@@ -151,6 +153,9 @@ def main():
     check("quest rewards: Forever XP wins, the rest from the first MaNGOS row",
           mr["qrw"]["1"] == [100, 450, [5], None] and mr["qrw"]["3"] == [50, 90, None, None])
     check("quest rewards: a Forever-only quest gets its XP and no money", mr["qrw"]["2"] == [0, 300, None, None])
+    mc, _ = _m.merge([("vmangos", {"qcount": {"1": [["c", 5, 10]]}}),
+                      ("cmangos", {"qcount": {"1": [["c", 5, 8]], "2": [["i", 7, 3]]}})])
+    check("objective counts: the first source with the quest wins", mc["qcount"]["1"] == [["c", 5, 10]] and mc["qcount"]["2"] == [["i", 7, 3]])
     qcol = os.path.join(tmp, "qtextcol"); os.makedirs(qcol)
     with open(os.path.join(qcol, "qrec-pc.lua"), "w", encoding="utf-8-sig") as f:
         f.write('QuesticusCollect = { ["qtext"] = { [5001] = { ["d"] = "Forever words, $N.", ["p"] = "Got them?", ["t"] = 5 } },'

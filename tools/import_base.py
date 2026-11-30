@@ -24,6 +24,7 @@ Master format (JSON keys are strings; ids are numbers in the values):
   world {itemId: minLevel}               world drops (shared loot tables)
   spw   {"c123": [[map, x, y, x, y, ...], ...]}   world coordinates per map
   oskill {objId: [skill, level]}         gathering nodes ("Herbalism", "Mining") from the chest's lock
+  qcount {questId: [["c"|"o"|"i", id, count], ...]}   objectives' required counts
 """
 import csv, json, sys, os
 from collections import defaultdict
@@ -82,7 +83,7 @@ def read_locks(path):
 def build(tables, locks=None):
     T = {k: Table(final_patch(tables.get(k))) for k in TABLES}
     out = {k: {} for k in ["npc", "obj", "item", "quest", "qg", "qe", "drop", "odrop", "idrop", "vend", "rew", "start", "world", "spw", "qrw",
-                           "qtext", "qgreet", "oskill"]}
+                           "qtext", "qgreet", "oskill", "qcount"]}
 
     # --- creatures
     ct = T["creature_template"]
@@ -220,6 +221,10 @@ def build(tables, locks=None):
     q_det, q_obj, q_req = qt.col("details"), qt.col("objectives"), qt.col("requestitemstext")
     q_off, q_end = qt.col("offerrewardtext"), qt.col("endtext")
     q_ot = [qt.col("objectivetext%d" % k) for k in range(1, 5)]
+    # objectives: creatures or objects (a negative id is an object), then items
+    req_cols = [(qt.col("reqcreatureorgoid%d" % k), qt.col("reqcreatureorgocount%d" % k)) for k in range(1, 5)] + \
+               [(qt.col("reqitemid%d" % k), qt.col("reqitemcount%d" % k)) for k in range(1, 5)]
+    req_cols = [(k, a, c) for k, (a, c) in enumerate(req_cols) if a is not None and c is not None]
 
     # questgiver greetings (the text above an NPC's / object's quest list): {"c234": text, "o123": text}
     gt = T["questgiver_greeting"]
@@ -246,6 +251,9 @@ def build(tables, locks=None):
         xp = full_xp(r[q_lv] if q_lv is not None else None, maxm)
         if money > 0 or xp or ch or fixed:
             out["qrw"][r[q_e]] = [max(0, money or 0), xp, ch or None, fixed or None]
+        cnt = [["i" if k >= 4 else "o" if r[a] < 0 else "c", abs(r[a]), r[c]] for k, a, c in req_cols if r[a]]
+        if cnt:
+            out["qcount"][r[q_e]] = cnt
         # quest dialog: d = details (the NPC's offer), o = objectives, p = progress ("have you got them?"),
         # c = completion (the turn-in text), e = end text, ot = the objectives' own lines
         tx = {}

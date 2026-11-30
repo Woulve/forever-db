@@ -19,6 +19,7 @@ source has is kept, so each source adds what the others are missing.
   spz                        Forever map positions (uiMap, 0-1000), Forever source first
                              (both capped at SPAWN_CAP points per creature; objects keep all)
   oskill                     gathering nodes' skill and level (MaNGOS dumps), first source wins
+  qcount                     quest objectives' required counts (MaNGOS dumps), first source wins
   loc                        translated names (union, first source per locale wins)
   src                        which sources have each npc/obj/item/quest: bit k = k-th source
 
@@ -43,7 +44,8 @@ PASS = ["qx", "nfac", "dng", "ind",    # single-source detail tables: first sour
         "ptl", "qwk",
         "qgreet",                                                   # questgiver greetings (MaNGOS dumps)
         "nyi",                                                      # never implemented (AllTheThings), e.g. the Forever beta event loot
-        "oskill"]                                                   # gathering nodes' skill (MaNGOS dumps)
+        "oskill",                                                   # gathering nodes' skill (MaNGOS dumps)
+        "qcount"]                                                   # quest objectives' required counts (MaNGOS dumps)
 FIELDS = {"npc": ["name", "sub", "minLv", "maxLv", "rank"], "obj": ["name"],
           "item": ["name", "quality", "reqLevel", "ilvl", "class", "subclass", "slot", "icon", "classes", "skill",
                    "skillRank", "races", "minFaction", "minRep"],
