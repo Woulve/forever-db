@@ -2021,6 +2021,8 @@ t[84200]={o="Give Deliana your Shadowcraft Cap and Shadowcraft Tunic."}
 t[84202]={o="Give Deliana your Helm of Valor and Breastplate of Valor."}
 t[84203]={o="Give Mokvar your Wildheart Cowl and Wildheart Vest."}
 t[84204]={o="Give Mokvar your Beaststalker's Cap and Beaststalker's Tunic."}
+t[84205]={o="Give Mokvar your Magister's Crown and Magister's Robes."}
+t[84207]={o="Give Mokvar your Shadowcraft Cap and Shadowcraft Tunic."}
 t[84208]={o="Give Mokvar your Coif of Elements and Vest of Elements."}
 t[84210]={o="Give Mokvar your Helm of Valor and Breastplate of Valor."}
 t[84211]={o="Recover the rest of the materials and return to Nami in Everlook."}
@@ -3235,6 +3237,7 @@ t[97405]={o="Knaz Blunderflame wants you to kill 3 Mosh'Ogg Spellcrafters, 3 Mos
 t[97411]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Lightforge Bracers to Mokvar in Orgrimmar."}
 t[97412]={o="Bring a Lightforge Belt and a set of Lightforge Gauntlets to Mokvar in Orgrimmar."}
 t[97413]={o="Return to Mokvar in Orgrimmar with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders."}
+t[97414]={o="Give Mokvar your Lightforge Helm and Lightforge Breastplate."}
 t[97420]={o="Acquire 4 Drums of Crude Oil from the Venture Co. operations at Lake Nazferiti, then return to Knaz Blunderflame in Stranglethorn Vale."}
 t[97446]={o="Inspect the riding kodos to choose your first mount."}
 t[97447]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bindings of the Elements to Deliana in Ironforge."}
@@ -3516,6 +3519,8 @@ t[99257]={o="Slay a Decrepit Pylon Protector for their Depleted Crystal Heart an
 t[99258]={o="Throw the Depleted Crystal Heart into an Unstable Mana Rift. Return to Historian Biraxas within the temple of Shen'dralas with proof of success or failure."}
 t[99260]={o="Speak with Elaadrin Evengale in Valanaar."}
 t[99326]={o="Inspect the riding horses to choose your first mount."}
+t[99366]={o="Inspect the armored riding horses to choose your epic mount."}
+t[99367]={o="Inspect the armored riding horses to choose your epic mount."}
 t[99411]={o="Ahab Wheathoof at Bloodhoof Village in Mulgore wants you to feed his prized puppy, Kyle the Frenzied. Feed Kyle Tender Strider Meat and return to Ahab Wheathoof."}
 t[99435]={o="Follow Reginald Windsor through Stormwind. Protect him from harm! Speak to Squire Rowe if you need to contact Reginald Windsor again."}
 t[99670]={o="Return to Jereman at the Cradle of Tranquility."}
