@@ -5,11 +5,13 @@
 # new recordings are pushed to the addon repo (repository_dispatch), or by hand.
 # Only when the merged data actually changed: commits the ForeverDB addon folder, tags it,
 # uploads it to CurseForge (project 1807282) and refreshes the "latest" GitHub release.
+# A fork first merges the original repository's main, which brings its recordings and fixes, and only
+# refreshes its own "latest" release: it commits, tags and uploads nothing.
 name: Build database
 
 on:
   schedule:
-    - cron: "17 7,19 * * *"
+    - cron: "17 9,21 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -39,6 +41,23 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Merge the original repository (forks only)
+        if: github.repository != 'foreverfraddons/forever-db'
+        run: |
+          git config user.name "forever-db bot"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch -q https://github.com/foreverfraddons/forever-db.git main
+          # the generated folders, the manifest and the recordings are the original's; a conflict anywhere else stops
+          # the build, and the last release stays
+          GENERATED="ForeverDB ForeverDB_Full ForeverDB_Locales manifest.json REPORT.md recorded"
+          if ! git merge -q --no-edit FETCH_HEAD; then
+            git checkout --theirs -- $GENERATED 2>/dev/null || true
+            git add -A -- $GENERATED
+            left=$(git diff --name-only --diff-filter=U)
+            [ -z "$left" ] || { echo "::error::merging the original repository conflicts in: $left"; exit 1; }
+            git commit -q --no-edit
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -212,7 +231,7 @@ jobs:
           if [ "$NEW" = "$OLD" ] && [ "${{ inputs.force }}" != "true" ]; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Keep recordings (also when the data didn't change)
-        if: steps.diff.outputs.changed != 'true'
+        if: steps.diff.outputs.changed != 'true' && github.repository == 'foreverfraddons/forever-db'
         run: |
           if [ -n "$(git status --porcelain recorded)" ]; then
             git config user.name "forever-db bot"
@@ -262,11 +281,13 @@ jobs:
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           git config user.name "forever-db bot"
           git config user.email "actions@users.noreply.github.com"
-          cp dist/report.md REPORT.md
-          git add manifest.json ForeverDB ForeverDB_Full ForeverDB_Locales REPORT.md recorded
-          git commit -m "ForeverDB $VERSION (data ${{ steps.diff.outputs.new }})" || true
-          git tag "v$VERSION"
-          git push origin HEAD "v$VERSION"
+          if [ "$GITHUB_REPOSITORY" = "foreverfraddons/forever-db" ]; then
+            cp dist/report.md REPORT.md
+            git add manifest.json ForeverDB ForeverDB_Full ForeverDB_Locales REPORT.md recorded
+            git commit -m "ForeverDB $VERSION (data ${{ steps.diff.outputs.new }})" || true
+            git tag "v$VERSION"
+            git push origin HEAD "v$VERSION"
+          fi
           gh release delete latest --yes --cleanup-tag || true
           gh release create latest dist/forever.json.gz dist/*.zip dist/report.md dist/report.json --title "Forever database (latest)" \
             --notes "ForeverDB $VERSION, built $(date -u +%F) from the Forever client tables + AllTheThings ${REF_ATT}, QuestieDB ${REF_QUESTIE}, VMaNGOS ${REF_VMANGOS}, cMaNGOS ${REF_CMANGOS}, pfQuest ${REF_PFQUEST}, LegacyForever ${REF_LEGACY}, Shortest Path Forever ${REF_SPF}, Drop Tables ${REF_DROPTABLES} + recordings. Hash ${{ steps.diff.outputs.new }}. See report.md for the cross-check."
